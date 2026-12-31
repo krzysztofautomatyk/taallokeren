@@ -1,0 +1,301 @@
+﻿ID;Kategoria;Polski;Niderlandzki
+1;Powitania i codzienna komunikacja;Dzień dobry.;Goedemorgen.
+2;Powitania i codzienna komunikacja;Dobry wieczór.;Goedenavond.
+3;Powitania i codzienna komunikacja;Cześć, jak się masz?;Dag, hoe gaat het?
+4;Powitania i codzienna komunikacja;Dobrze, dziękuję.;Goed, bedankt.
+5;Powitania i codzienna komunikacja;Do zobaczenia jutro.;Tot morgen.
+6;Powitania i codzienna komunikacja;Miłej zmiany.;Een fijne shift.
+7;Powitania i codzienna komunikacja;Jak minęła zmiana?;Hoe was de shift?
+8;Powitania i codzienna komunikacja;Wszystko w porządku?;Alles in orde?
+9;Powitania i codzienna komunikacja;Tak, wszystko dobrze.;Ja, alles is in orde.
+10;Powitania i codzienna komunikacja;Nie ma problemu.;Geen probleem.
+11;Powitania i codzienna komunikacja;Dziękuję za pomoc.;Bedankt voor je hulp.
+12;Powitania i codzienna komunikacja;Przepraszam.;Sorry.
+13;Powitania i codzienna komunikacja;Chwileczkę.;Een ogenblikje.
+14;Powitania i codzienna komunikacja;Już idę.;Ik kom eraan.
+15;Powitania i codzienna komunikacja;Jestem w drodze.;Ik ben onderweg.
+16;Powitania i codzienna komunikacja;Jestem tutaj.;Ik ben hier.
+17;Powitania i codzienna komunikacja;Nie wiem.;Ik weet het niet.
+18;Powitania i codzienna komunikacja;Jeszcze nie wiem.;Ik weet het nog niet.
+19;Powitania i codzienna komunikacja;Dam ci znać.;Ik laat het je weten.
+20;Powitania i codzienna komunikacja;Do zobaczenia później.;Tot straks.
+21;Rozumienie i pytania;Nie rozumiem.;Ik begrijp het niet.
+22;Rozumienie i pytania;Czy możesz to powtórzyć?;Kun je dat herhalen?
+23;Rozumienie i pytania;Czy możesz mówić wolniej?;Kun je wat trager spreken?
+24;Rozumienie i pytania;Co to znaczy?;Wat betekent dat?
+25;Rozumienie i pytania;Jak to się nazywa?;Hoe heet dat?
+26;Rozumienie i pytania;Czy możesz mi to pokazać?;Kun je me dat tonen?
+27;Rozumienie i pytania;Czy możesz mi pomóc?;Kun je me helpen?
+28;Rozumienie i pytania;Czy możesz to wyjaśnić?;Kun je dat uitleggen?
+29;Rozumienie i pytania;Czy dobrze cię rozumiem?;Begrijp ik je goed?
+30;Rozumienie i pytania;Mówisz o tym czujniku?;Bedoel je deze sensor?
+31;Rozumienie i pytania;Który robot?;Welke robot?
+32;Rozumienie i pytania;Która linia?;Welke lijn?
+33;Rozumienie i pytania;Co się stało?;Wat is er gebeurd?
+34;Rozumienie i pytania;Co masz na myśli?;Wat bedoel je?
+35;Rozumienie i pytania;Nie słyszę cię dobrze.;Ik hoor je niet goed.
+36;Rozumienie i pytania;Czy możesz powiedzieć to jeszcze raz?;Kun je dat nog eens zeggen?
+37;Rozumienie i pytania;Uczę się niderlandzkiego.;Ik leer Nederlands.
+38;Rozumienie i pytania;Mówię trochę po niderlandzku.;Ik spreek een beetje Nederlands.
+39;Rozumienie i pytania;Czy możesz mówić po angielsku?;Kun je Engels spreken?
+40;Rozumienie i pytania;Teraz rozumiem.;Nu begrijp ik het.
+41;Lokalizacje i czas;Gdzie jesteś?;Waar ben je?
+42;Lokalizacje i czas;Gdzie jest problem?;Waar is het probleem?
+43;Lokalizacje i czas;Jestem na linii drugiej.;Ik ben op lijn twee.
+44;Lokalizacje i czas;Jestem przy robocie.;Ik ben bij de robot.
+45;Lokalizacje i czas;Przyjdź do stanowiska trzy.;Kom naar station drie.
+46;Lokalizacje i czas;Gdzie jest szafa sterownicza?;Waar is de schakelkast?
+47;Lokalizacje i czas;Jest po lewej stronie.;Het is aan de linkerkant.
+48;Lokalizacje i czas;Jest po prawej stronie.;Het is aan de rechterkant.
+49;Lokalizacje i czas;Jest za maszyną.;Het is achter de machine.
+50;Lokalizacje i czas;Jest przed maszyną.;Het is voor de machine.
+51;Lokalizacje i czas;Jest obok przenośnika.;Het is naast de transportband.
+52;Lokalizacje i czas;Gdzie są narzędzia?;Waar is het gereedschap?
+53;Lokalizacje i czas;Jestem w warsztacie.;Ik ben in de werkplaats.
+54;Lokalizacje i czas;Będę za pięć minut.;Ik ben er over vijf minuten.
+55;Lokalizacje i czas;Potrzebuję dziesięciu minut.;Ik heb tien minuten nodig.
+56;Lokalizacje i czas;Kiedy to się stało?;Wanneer is dat gebeurd?
+57;Lokalizacje i czas;Od kiedy?;Sinds wanneer?
+58;Lokalizacje i czas;Dzisiaj rano.;Vanmorgen.
+59;Lokalizacje i czas;Wczoraj wieczorem.;Gisteravond.
+60;Lokalizacje i czas;Za chwilę wrócę.;Ik ben zo terug.
+61;Zgłaszanie awarii;Linia stoi.;De lijn staat stil.
+62;Zgłaszanie awarii;Maszyna nie działa.;De machine werkt niet.
+63;Zgłaszanie awarii;Robot nie uruchamia się.;De robot start niet.
+64;Zgłaszanie awarii;Silnik się nie obraca.;De motor draait niet.
+65;Zgłaszanie awarii;Przenośnik się nie porusza.;De transportband beweegt niet.
+66;Zgłaszanie awarii;Jest awaria.;Er is een storing.
+67;Zgłaszanie awarii;Jest problem z czujnikiem.;Er is een probleem met de sensor.
+68;Zgłaszanie awarii;Mamy problem z PLC.;We hebben een probleem met de PLC.
+69;Zgłaszanie awarii;Nie ma połączenia.;Er is geen verbinding.
+70;Zgłaszanie awarii;Nie ma zasilania.;Er is geen voeding.
+71;Zgłaszanie awarii;Nie ma ciśnienia.;Er is geen druk.
+72;Zgłaszanie awarii;Skaner niczego nie odczytuje.;De scanner leest niets.
+73;Zgłaszanie awarii;Ekran jest czarny.;Het scherm is zwart.
+74;Zgłaszanie awarii;Drzwi się nie zamykają.;De deur sluit niet.
+75;Zgłaszanie awarii;Czujnik nie daje sygnału.;De sensor geeft geen signaal.
+76;Zgłaszanie awarii;Problem powraca.;Het probleem komt terug.
+77;Zgłaszanie awarii;Maszyna zatrzymuje się co chwilę.;De machine stopt telkens.
+78;Zgłaszanie awarii;Słychać dziwny dźwięk.;Er is een vreemd geluid.
+79;Zgłaszanie awarii;Jest komunikat o błędzie.;Er is een foutmelding.
+80;Zgłaszanie awarii;Produkcja jest zatrzymana.;De productie ligt stil.
+81;Rozmowa z operatorem;Co nie działa?;Wat werkt er niet?
+82;Rozmowa z operatorem;Kiedy występuje awaria?;Wanneer treedt de storing op?
+83;Rozmowa z operatorem;Czy to zdarza się często?;Gebeurt dat vaak?
+84;Rozmowa z operatorem;Czy to pierwszy raz?;Is dit de eerste keer?
+85;Rozmowa z operatorem;Jaki komunikat widzisz?;Welke melding zie je?
+86;Rozmowa z operatorem;Co robiłeś wcześniej?;Wat deed je daarvoor?
+87;Rozmowa z operatorem;Czy coś zmieniłeś?;Heb je iets veranderd?
+88;Rozmowa z operatorem;Czy problem występuje przy każdym samochodzie?;Gebeurt dit bij elke auto?
+89;Rozmowa z operatorem;Którego samochodu to dotyczy?;Om welke auto gaat het?
+90;Rozmowa z operatorem;Czy linia jest zatrzymana?;Staat de lijn stil?
+91;Rozmowa z operatorem;Czy maszyna jest w trybie automatycznym?;Staat de machine in automatische modus?
+92;Rozmowa z operatorem;Pokaż mi, gdzie jest problem.;Toon me waar het probleem is.
+93;Rozmowa z operatorem;Czy możesz opisać problem?;Kun je het probleem beschrijven?
+94;Rozmowa z operatorem;Czy widziałeś coś nietypowego?;Heb je iets ongewoons gezien?
+95;Rozmowa z operatorem;Czy awaria pojawiła się ponownie?;Is de storing teruggekomen?
+96;Rozmowa z operatorem;Czy inne stanowiska działają?;Werken de andere stations?
+97;Rozmowa z operatorem;Czy problem występuje zawsze tutaj?;Doet het probleem zich altijd hier voor?
+98;Rozmowa z operatorem;Czy masz numer błędu?;Heb je de foutcode?
+99;Rozmowa z operatorem;Dziękuję za informację.;Bedankt voor de informatie.
+100;Rozmowa z operatorem;Sprawdzę to.;Ik ga het controleren.
+101;Diagnostyka ogólna;Muszę sprawdzić czujnik.;Ik moet de sensor controleren.
+102;Diagnostyka ogólna;Muszę sprawdzić silnik.;Ik moet de motor controleren.
+103;Diagnostyka ogólna;Sprawdzę przewód.;Ik ga de kabel controleren.
+104;Diagnostyka ogólna;Sprawdzę połączenie.;Ik ga de verbinding controleren.
+105;Diagnostyka ogólna;Potrzebuję schematu.;Ik heb het schema nodig.
+106;Diagnostyka ogólna;Potrzebuję dokumentacji.;Ik heb de documentatie nodig.
+107;Diagnostyka ogólna;Szukam przyczyny.;Ik zoek de oorzaak.
+108;Diagnostyka ogólna;Nie znalazłem jeszcze przyczyny.;Ik heb de oorzaak nog niet gevonden.
+109;Diagnostyka ogólna;Znalazłem przyczynę.;Ik heb de oorzaak gevonden.
+110;Diagnostyka ogólna;To może być czujnik.;Het kan de sensor zijn.
+111;Diagnostyka ogólna;Myślę, że to przewód.;Ik denk dat het de kabel is.
+112;Diagnostyka ogólna;Nie jestem jeszcze pewien.;Ik ben nog niet zeker.
+113;Diagnostyka ogólna;Sprawdzam sygnały.;Ik controleer de signalen.
+114;Diagnostyka ogólna;Sprawdzam historię alarmów.;Ik bekijk de alarmhistoriek.
+115;Diagnostyka ogólna;Porównuję wartości.;Ik vergelijk de waarden.
+116;Diagnostyka ogólna;Wartość jest za wysoka.;De waarde is te hoog.
+117;Diagnostyka ogólna;Wartość jest za niska.;De waarde is te laag.
+118;Diagnostyka ogólna;Wynik jest prawidłowy.;Het resultaat is correct.
+119;Diagnostyka ogólna;Nie widzę niczego nietypowego.;Ik zie niets ongewoons.
+120;Diagnostyka ogólna;Potrzebuję więcej czasu.;Ik heb meer tijd nodig.
+121;Elektryka i czujniki;Sprawdzam napięcie.;Ik controleer de spanning.
+122;Elektryka i czujniki;Gdzie jest schemat elektryczny?;Waar is het elektrisch schema?
+123;Elektryka i czujniki;Bezpiecznik jest uszkodzony.;De zekering is defect.
+124;Elektryka i czujniki;Przewód jest uszkodzony.;De kabel is beschadigd.
+125;Elektryka i czujniki;Wtyczka jest poluzowana.;De stekker zit los.
+126;Elektryka i czujniki;Złącze jest uszkodzone.;De connector is beschadigd.
+127;Elektryka i czujniki;Zasilacz nie działa.;De voeding werkt niet.
+128;Elektryka i czujniki;Brakuje sygnału wejściowego.;Het ingangssignaal ontbreekt.
+129;Elektryka i czujniki;Wyjście nie jest aktywne.;De uitgang is niet actief.
+130;Elektryka i czujniki;Czujnik jest zabrudzony.;De sensor is vuil.
+131;Elektryka i czujniki;Czujnik jest źle ustawiony.;De sensor is verkeerd afgesteld.
+132;Elektryka i czujniki;Czujnik wykrywa samochód.;De sensor detecteert de auto.
+133;Elektryka i czujniki;Czujnik nie wykrywa części.;De sensor detecteert het onderdeel niet.
+134;Elektryka i czujniki;Przekaźnik jest uszkodzony.;Het relais is defect.
+135;Elektryka i czujniki;Gdzie jest listwa zaciskowa?;Waar is de klemmenstrook?
+136;Elektryka i czujniki;Mamy zwarcie.;We hebben kortsluiting.
+137;Elektryka i czujniki;Występuje przerwa w obwodzie.;Er is een onderbreking in de kring.
+138;Elektryka i czujniki;Napięcie jest stabilne.;De spanning is stabiel.
+139;Elektryka i czujniki;Muszę wymienić przewód.;Ik moet de kabel vervangen.
+140;Elektryka i czujniki;Muszę sprawdzić okablowanie.;Ik moet de bedrading controleren.
+141;PLC, HMI i sieci OT;PLC jest w trybie RUN.;De PLC staat in RUN.
+142;PLC, HMI i sieci OT;PLC nie odpowiada.;De PLC reageert niet.
+143;PLC, HMI i sieci OT;Sprawdzam program PLC.;Ik bekijk het PLC-programma.
+144;PLC, HMI i sieci OT;Czy wejście jest aktywne?;Is de ingang actief?
+145;PLC, HMI i sieci OT;Czy wyjście jest aktywne?;Is de uitgang actief?
+146;PLC, HMI i sieci OT;Nie otrzymuję sygnału.;Ik krijg geen signaal.
+147;PLC, HMI i sieci OT;Nie widzę tego alarmu na ekranie.;Ik zie dat alarm niet op het scherm.
+148;PLC, HMI i sieci OT;Gdzie jest lista alarmów?;Waar is de alarmlijst?
+149;PLC, HMI i sieci OT;Panel operatorski nie odpowiada.;Het bedieningspaneel reageert niet.
+150;PLC, HMI i sieci OT;Komunikacja została przerwana.;De communicatie is onderbroken.
+151;PLC, HMI i sieci OT;Sprawdzam połączenie sieciowe.;Ik controleer de netwerkverbinding.
+152;PLC, HMI i sieci OT;Jaki jest adres IP?;Wat is het IP-adres?
+153;PLC, HMI i sieci OT;Urządzenie jest offline.;Het toestel is offline.
+154;PLC, HMI i sieci OT;Urządzenie jest znowu online.;Het toestel is weer online.
+155;PLC, HMI i sieci OT;Sprawdzam przełącznik sieciowy.;Ik controleer de netwerkswitch.
+156;PLC, HMI i sieci OT;Potrzebuję dostępu do systemu.;Ik heb toegang tot het systeem nodig.
+157;PLC, HMI i sieci OT;Nie mam dostępu.;Ik heb geen toegang.
+158;PLC, HMI i sieci OT;Czy jest kopia zapasowa?;Is er een back-up?
+159;PLC, HMI i sieci OT;Muszę sprawdzić konfigurację.;Ik moet de configuratie controleren.
+160;PLC, HMI i sieci OT;Nie zmieniłem programu.;Ik heb het programma niet gewijzigd.
+161;Roboty, napędy i mechanika;Robot jest zatrzymany.;De robot staat stil.
+162;Roboty, napędy i mechanika;Robot nie osiąga pozycji.;De robot bereikt de positie niet.
+163;Roboty, napędy i mechanika;Napęd zgłasza błąd.;De aandrijving geeft een foutmelding.
+164;Roboty, napędy i mechanika;Silnik jest za gorący.;De motor is te warm.
+165;Roboty, napędy i mechanika;Pas jest zużyty.;De riem is versleten.
+166;Roboty, napędy i mechanika;Łożysko jest uszkodzone.;Het lager is defect.
+167;Roboty, napędy i mechanika;Śruba jest poluzowana.;De bout zit los.
+168;Roboty, napędy i mechanika;Część się zablokowała.;Het onderdeel zit vast.
+169;Roboty, napędy i mechanika;Mechanizm się nie porusza.;Het mechanisme beweegt niet.
+170;Roboty, napędy i mechanika;Chwytak nie otwiera się.;De grijper gaat niet open.
+171;Roboty, napędy i mechanika;Chwytak nie zamyka się.;De grijper gaat niet dicht.
+172;Roboty, napędy i mechanika;Sprawdzam pozycję robota.;Ik controleer de positie van de robot.
+173;Roboty, napędy i mechanika;Muszę sprawdzić napęd.;Ik moet de aandrijving controleren.
+174;Roboty, napędy i mechanika;Przenośnik jest zablokowany.;De transportband is geblokkeerd.
+175;Roboty, napędy i mechanika;Słychać hałas z silnika.;Er komt lawaai uit de motor.
+176;Roboty, napędy i mechanika;Część nie jest na swoim miejscu.;Het onderdeel zit niet op zijn plaats.
+177;Roboty, napędy i mechanika;Mocowanie jest uszkodzone.;De bevestiging is beschadigd.
+178;Roboty, napędy i mechanika;Muszę sprawdzić mechanizm.;Ik moet het mechanisme controleren.
+179;Roboty, napędy i mechanika;Potrzebujemy mechanika.;We hebben een mechanieker nodig.
+180;Roboty, napędy i mechanika;Napęd działa znowu.;De aandrijving werkt weer.
+181;Pneumatyka i montaż końcowy;Ciśnienie jest za niskie.;De druk is te laag.
+182;Pneumatyka i montaż końcowy;Jest wyciek powietrza.;Er is een luchtlek.
+183;Pneumatyka i montaż końcowy;Cylinder się nie wysuwa.;De cilinder schuift niet uit.
+184;Pneumatyka i montaż końcowy;Cylinder się nie cofa.;De cilinder schuift niet in.
+185;Pneumatyka i montaż końcowy;Zawór nie reaguje.;Het ventiel reageert niet.
+186;Pneumatyka i montaż końcowy;Przewód powietrzny jest uszkodzony.;De luchtslang is beschadigd.
+187;Pneumatyka i montaż końcowy;Sprawdzam ciśnienie powietrza.;Ik controleer de luchtdruk.
+188;Pneumatyka i montaż końcowy;Gdzie jest manometr?;Waar is de manometer?
+189;Pneumatyka i montaż końcowy;Narzędzie montażowe nie działa.;Het montagegereedschap werkt niet.
+190;Pneumatyka i montaż końcowy;Wkrętarka zgłasza błąd.;De schroefmachine geeft een foutmelding.
+191;Pneumatyka i montaż końcowy;Moment dokręcania jest za niski.;Het aanhaalmoment is te laag.
+192;Pneumatyka i montaż końcowy;Moment dokręcania jest za wysoki.;Het aanhaalmoment is te hoog.
+193;Pneumatyka i montaż końcowy;Kod kreskowy nie jest czytelny.;De barcode is niet leesbaar.
+194;Pneumatyka i montaż końcowy;Numer podwozia nie został rozpoznany.;Het chassisnummer is niet herkend.
+195;Pneumatyka i montaż końcowy;Brakuje części.;Er ontbreekt een onderdeel.
+196;Pneumatyka i montaż końcowy;To jest niewłaściwa część.;Dit is het verkeerde onderdeel.
+197;Pneumatyka i montaż końcowy;Samochód nie jest we właściwej pozycji.;De auto staat niet in de juiste positie.
+198;Pneumatyka i montaż końcowy;Sprawdzam stanowisko montażowe.;Ik controleer het montagestation.
+199;Pneumatyka i montaż końcowy;Występuje problem z podnośnikiem.;Er is een probleem met de hefbrug.
+200;Pneumatyka i montaż końcowy;Czy ten samochód został sprawdzony?;Is deze auto gecontroleerd?
+201;Bezpieczeństwo;Uwaga!;Opgelet!
+202;Bezpieczeństwo;Stop, to nie jest bezpieczne.;Stop, dit is niet veilig.
+203;Bezpieczeństwo;Nie uruchamiaj jeszcze maszyny.;Start de machine nog niet.
+204;Bezpieczeństwo;Pozostań poza strefą zagrożenia.;Blijf uit de gevarenzone.
+205;Bezpieczeństwo;Czy instalacja jest pozbawiona napięcia?;Is de installatie spanningsloos?
+206;Bezpieczeństwo;Czy instalacja jest zabezpieczona?;Is de installatie beveiligd?
+207;Bezpieczeństwo;Musimy przestrzegać procedury.;We moeten de procedure volgen.
+208;Bezpieczeństwo;Czy wszyscy są poza strefą?;Is iedereen buiten de zone?
+209;Bezpieczeństwo;Nie wchodź do strefy robota.;Ga de robotzone niet in.
+210;Bezpieczeństwo;Gdzie jest wyłącznik awaryjny?;Waar is de noodstop?
+211;Bezpieczeństwo;Wyłącznik awaryjny jest wciśnięty.;De noodstop is ingedrukt.
+212;Bezpieczeństwo;Osłona jest otwarta.;De afscherming staat open.
+213;Bezpieczeństwo;Czy drzwi bezpieczeństwa są zamknięte?;Is de veiligheidsdeur gesloten?
+214;Bezpieczeństwo;Nie dotykaj tego.;Raak dat niet aan.
+215;Bezpieczeństwo;Załóż okulary ochronne.;Zet je veiligheidsbril op.
+216;Bezpieczeństwo;Uważaj na ruchome części.;Pas op voor bewegende onderdelen.
+217;Bezpieczeństwo;Potrzebujemy pozwolenia.;We hebben toestemming nodig.
+218;Bezpieczeństwo;Czy zostało to sprawdzone?;Is dat gecontroleerd?
+219;Bezpieczeństwo;Nie jestem pewien, czy jest bezpiecznie.;Ik weet niet zeker of het veilig is.
+220;Bezpieczeństwo;Najpierw bezpieczeństwo.;Veiligheid eerst.
+221;Narzędzia i części zamienne;Potrzebuję narzędzi.;Ik heb gereedschap nodig.
+222;Narzędzia i części zamienne;Potrzebuję części zamiennej.;Ik heb een reserveonderdeel nodig.
+223;Narzędzia i części zamienne;Gdzie jest magazyn części zamiennych?;Waar is het magazijn voor reserveonderdelen?
+224;Narzędzia i części zamienne;Czy mamy ten czujnik na stanie?;Hebben we deze sensor op voorraad?
+225;Narzędzia i części zamienne;Nie mamy go na stanie.;We hebben hem niet op voorraad.
+226;Narzędzia i części zamienne;Jaki jest numer części?;Wat is het onderdeelnummer?
+227;Narzędzia i części zamienne;Czy to właściwy typ?;Is dit het juiste type?
+228;Narzędzia i części zamienne;Potrzebuję multimetru.;Ik heb een multimeter nodig.
+229;Narzędzia i części zamienne;Potrzebuję śrubokrętu.;Ik heb een schroevendraaier nodig.
+230;Narzędzia i części zamienne;Potrzebuję klucza imbusowego.;Ik heb een inbussleutel nodig.
+231;Narzędzia i części zamienne;Potrzebuję laptopa.;Ik heb een laptop nodig.
+232;Narzędzia i części zamienne;Potrzebuję klucza dynamometrycznego.;Ik heb een momentsleutel nodig.
+233;Narzędzia i części zamienne;Czy możesz przynieść przewód?;Kun je een kabel meebrengen?
+234;Narzędzia i części zamienne;Czy masz klucz?;Heb je een sleutel?
+235;Narzędzia i części zamienne;Mogę pożyczyć to narzędzie?;Mag ik dit gereedschap lenen?
+236;Narzędzia i części zamienne;Gdzie to odłożyć?;Waar moet ik dit terugleggen?
+237;Narzędzia i części zamienne;Czekamy na część.;We wachten op een onderdeel.
+238;Narzędzia i części zamienne;Część została zamówiona.;Het onderdeel is besteld.
+239;Narzędzia i części zamienne;Przyniosę nowy czujnik.;Ik breng een nieuwe sensor mee.
+240;Narzędzia i części zamienne;Sprawdzę zapasy.;Ik ga de voorraad controleren.
+241;Naprawy i testowanie;Wymieniłem czujnik.;Ik heb de sensor vervangen.
+242;Naprawy i testowanie;Wymieniłem przewód.;Ik heb de kabel vervangen.
+243;Naprawy i testowanie;Sprawdziłem silnik.;Ik heb de motor gecontroleerd.
+244;Naprawy i testowanie;Wyczyściłem czujnik.;Ik heb de sensor schoongemaakt.
+245;Naprawy i testowanie;Ustawiłem czujnik.;Ik heb de sensor afgesteld.
+246;Naprawy i testowanie;Naprawa została zakończona.;De herstelling is klaar.
+247;Naprawy i testowanie;Awaria została usunięta.;De storing is opgelost.
+248;Naprawy i testowanie;Musimy jeszcze przetestować.;We moeten nog testen.
+249;Naprawy i testowanie;Test nie powiódł się.;De test is mislukt.
+250;Naprawy i testowanie;Test zakończył się pomyślnie.;De test is geslaagd.
+251;Naprawy i testowanie;Wszystko działa prawidłowo.;Alles werkt naar behoren.
+252;Naprawy i testowanie;Linia znowu pracuje.;De lijn draait weer.
+253;Naprawy i testowanie;Sprawdzę to jeszcze raz.;Ik ga het nog eens controleren.
+254;Naprawy i testowanie;Czy problem nadal występuje?;Is het probleem er nog?
+255;Naprawy i testowanie;Nie widzę już błędu.;Ik zie de foutmelding niet meer.
+256;Naprawy i testowanie;Musimy obserwować maszynę.;We moeten de machine opvolgen.
+257;Naprawy i testowanie;Problem nie został jeszcze rozwiązany.;Het probleem is nog niet opgelost.
+258;Naprawy i testowanie;Potrzebujemy dodatkowego testu.;We hebben een extra test nodig.
+259;Naprawy i testowanie;Zgłoszę wynik testu.;Ik zal het testresultaat doorgeven.
+260;Naprawy i testowanie;Naprawa była tymczasowa.;De herstelling was tijdelijk.
+261;Przekazanie zmiany i raportowanie;Jak minęła ranna zmiana?;Hoe was de vroege shift?
+262;Przekazanie zmiany i raportowanie;Czy było dużo awarii?;Waren er veel storingen?
+263;Przekazanie zmiany i raportowanie;Mieliśmy jedną dużą awarię.;We hadden één grote storing.
+264;Przekazanie zmiany i raportowanie;Linia stała przez dwadzieścia minut.;De lijn heeft twintig minuten stilgestaan.
+265;Przekazanie zmiany i raportowanie;Przyczyną był uszkodzony czujnik.;De oorzaak was een defecte sensor.
+266;Przekazanie zmiany i raportowanie;Wszystko znowu działa.;Alles werkt weer.
+267;Przekazanie zmiany i raportowanie;Problem wystąpił ponownie.;Het probleem is teruggekomen.
+268;Przekazanie zmiany i raportowanie;Nie znaleźliśmy jeszcze przyczyny.;We hebben de oorzaak nog niet gevonden.
+269;Przekazanie zmiany i raportowanie;Czekamy na dostawę części.;We wachten op de levering van een onderdeel.
+270;Przekazanie zmiany i raportowanie;Czy możesz dalej się tym zajmować?;Kun je dit verder opvolgen?
+271;Przekazanie zmiany i raportowanie;Zapisałem to w raporcie.;Ik heb het in het verslag genoteerd.
+272;Przekazanie zmiany i raportowanie;Przekazałem informację.;Ik heb het doorgegeven.
+273;Przekazanie zmiany i raportowanie;Czy zgłoszenie jest zamknięte?;Is de melding afgesloten?
+274;Przekazanie zmiany i raportowanie;Zgłoszenie jest nadal otwarte.;De melding staat nog open.
+275;Przekazanie zmiany i raportowanie;Musimy zaplanować naprawę.;We moeten de herstelling inplannen.
+276;Przekazanie zmiany i raportowanie;Zadanie nie jest jeszcze zakończone.;De taak is nog niet klaar.
+277;Przekazanie zmiany i raportowanie;Kto zajmuje się tym problemem?;Wie volgt dit probleem op?
+278;Przekazanie zmiany i raportowanie;Wszystko jest opisane w systemie.;Alles staat in het systeem.
+279;Przekazanie zmiany i raportowanie;Nie było żadnych problemów.;Er waren geen problemen.
+280;Przekazanie zmiany i raportowanie;To jest ważne dla następnej zmiany.;Dit is belangrijk voor de volgende shift.
+281;Współpraca, planowanie i rozmowy;Co mamy dzisiaj do zrobienia?;Wat moeten we vandaag doen?
+282;Współpraca, planowanie i rozmowy;Co jest priorytetem?;Wat heeft voorrang?
+283;Współpraca, planowanie i rozmowy;Zacznę od linii drugiej.;Ik begin met lijn twee.
+284;Współpraca, planowanie i rozmowy;Możemy zrobić to razem.;We kunnen dat samen doen.
+285;Współpraca, planowanie i rozmowy;Potrzebuję twojej pomocy.;Ik heb je hulp nodig.
+286;Współpraca, planowanie i rozmowy;Czy możesz zadzwonić do automatyka?;Kun je de automatiseringsspecialist bellen?
+287;Współpraca, planowanie i rozmowy;Czy możemy skontaktować się z IT?;Kunnen we contact opnemen met IT?
+288;Współpraca, planowanie i rozmowy;Kto jest odpowiedzialny za tę linię?;Wie is verantwoordelijk voor deze lijn?
+289;Współpraca, planowanie i rozmowy;Muszę poinformować kierownika zespołu.;Ik moet de teamleider informeren.
+290;Współpraca, planowanie i rozmowy;Czy mamy dzisiaj spotkanie?;Hebben we vandaag een vergadering?
+291;Współpraca, planowanie i rozmowy;O której zaczyna się zmiana?;Hoe laat begint de shift?
+292;Współpraca, planowanie i rozmowy;O której kończysz pracę?;Hoe laat stop je met werken?
+293;Współpraca, planowanie i rozmowy;Czy masz teraz przerwę?;Heb je nu pauze?
+294;Współpraca, planowanie i rozmowy;Idę na przerwę.;Ik ga met pauze.
+295;Współpraca, planowanie i rozmowy;Chcesz kawę?;Wil je koffie?
+296;Współpraca, planowanie i rozmowy;Jak minął weekend?;Hoe was je weekend?
+297;Współpraca, planowanie i rozmowy;Pracuję na nocnej zmianie.;Ik werk in de nachtshift.
+298;Współpraca, planowanie i rozmowy;Dzisiaj pracuję do szóstej.;Vandaag werk ik tot zes uur.
+299;Współpraca, planowanie i rozmowy;To był pracowity dzień.;Het was een drukke dag.
+300;Współpraca, planowanie i rozmowy;Dobra robota!;Goed gedaan!

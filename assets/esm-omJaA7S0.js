@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DLsa-DNC.js","assets/dist-B0A_bvgq.js"])))=>i.map(i=>d[i]);
+import{i as e}from"./dist-B0A_bvgq.js";import{n}from"./preload-helper-CPBBbDFY.js";var t=e(`Share`,{web:()=>n(()=>import(`./web-DLsa-DNC.js`).then(e=>()=>new e.ShareWeb),__vite__mapDeps([0,1]))});export{t as Share};

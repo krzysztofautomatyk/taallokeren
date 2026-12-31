@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5NujKnqQ3URG+KAmA+YKq0+adh+iRK80OPJ2srpJ3ZU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://generativelanguage.googleapis.com" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaalLokeren — Nauka niderlandzkiego (Belgia) i polskiego</title>
+    <meta
+      name="description"
+      content="Aplikacja offline do nauki języka niderlandzkiego (Belgia, Lokeren) i polskiego z dialogami sytuacyjnymi oraz nagraniami audio AI."
+    />
+    <meta property="og:title" content="TaalLokeren — Nauka niderlandzkiego (Belgia) i polskiego" />
+    <meta
+      property="og:description"
+      content="Aplikacja offline do nauki języka niderlandzkiego (Belgia, Lokeren) i polskiego z dialogami sytuacyjnymi oraz nagraniami audio AI."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0969DA" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="TaalLokeren" />
+    <link rel="icon" type="image/svg+xml" href="/taallokeren/icon.svg" />
+    <link rel="apple-touch-icon" href="/taallokeren/apple-touch-icon.png" />
+    <script>
+      // Same check Mantine makes on start, done early so the page does not flash in the wrong theme.
+      try {
+        var saved = localStorage.getItem('taallokeren-theme');
+        var scheme =
+          saved === 'dark' || saved === 'light'
+            ? saved
+            : window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+        document.documentElement.setAttribute('data-mantine-color-scheme', scheme);
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/taallokeren/assets/index-B5AuyTaI.js"></script>
+    <link rel="modulepreload" crossorigin href="/taallokeren/assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="/taallokeren/assets/preload-helper-CPBBbDFY.js">
+    <link rel="modulepreload" crossorigin href="/taallokeren/assets/pl-BcLISdg6.js">
+    <link rel="modulepreload" crossorigin href="/taallokeren/assets/voiceUtils-CLJWwXl8.js">
+    <link rel="modulepreload" crossorigin href="/taallokeren/assets/studyShares-CXZiBdb_.js">
+    <link rel="modulepreload" crossorigin href="/taallokeren/assets/wavUtils-CKu5yCtQ.js">
+    <link rel="stylesheet" crossorigin href="/taallokeren/assets/index-DU715GrP.css">
+  <link rel="manifest" href="/taallokeren/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-D-DAfXZg.js","assets/dist-B0A_bvgq.js"])))=>i.map(i=>d[i]);
+import{i as e}from"./dist-B0A_bvgq.js";import{n}from"./preload-helper-CPBBbDFY.js";var t;{let e=t||={};e[e.Flush=0]=`Flush`,e[e.Add=1]=`Add`}var r=e(`TextToSpeech`,{web:()=>n(()=>import(`./web-D-DAfXZg.js`).then(e=>()=>new e.TextToSpeechWeb),__vite__mapDeps([0,1]))});`speechSynthesis`in window&&window.speechSynthesis;export{r as TextToSpeech};

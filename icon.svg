@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0969DA" />
+  <rect x="64" y="64" width="384" height="384" rx="56" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="10" />
+  <text x="256" y="302" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="184" font-weight="700" letter-spacing="-6" fill="#FFFFFF">TL</text>
+  <line x1="156" y1="358" x2="356" y2="358" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="14" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-jSEVIybG.js","assets/dist-CCYUP4GD.js"])))=>i.map(i=>d[i]);
+import{l as e}from"./dist-CCYUP4GD.js";import{n}from"./preload-helper-CPBBbDFY.js";var t;{let e=t||={};e[e.Flush=0]=`Flush`,e[e.Add=1]=`Add`}var r=e(`TextToSpeech`,{web:()=>n(()=>import(`./web-jSEVIybG.js`).then(e=>()=>new e.TextToSpeechWeb),__vite__mapDeps([0,1]))});`speechSynthesis`in window&&window.speechSynthesis;export{r as TextToSpeech};

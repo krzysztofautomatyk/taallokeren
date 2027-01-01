@@ -1,0 +1,1 @@
+export{r as CapacitorHttp}from"./dist-CCYUP4GD.js";
